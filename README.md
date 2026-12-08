@@ -29,4 +29,4 @@ Free, open-source party games for family and friends. Eight games, Bangla first,
 
 ## Get in touch
 
-Issues and pull requests on my repos are the best way to reach me.
+[LinkedIn](https://www.linkedin.com/in/md-amirul-islam-sadat-undefined-a915b6439/) · Issues and pull requests on my repos are also a good way to reach me.
