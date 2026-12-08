@@ -1,6 +1,6 @@
 # Hi, I'm Amirul 👋
 
-CSE student at **BRAC University**, Bangladesh. I build party games, web apps and developer tooling, mostly in JavaScript and Python.
+CSE student at **BRAC University**, Bangladesh, building toward a career as a **full-stack software engineer**. I make web apps, party games and developer tooling with JavaScript, Node.js, MySQL and Python.
 
 ## Featured project
 
